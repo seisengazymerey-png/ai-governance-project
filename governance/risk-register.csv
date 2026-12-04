@@ -1,0 +1,7 @@
+Risk ID,Risk Description,Likelihood,Impact,Risk Level,Mitigation Strategy,Responsible Owner
+R-01,Prompt Injection: user tries to override system instructions (e.g. 'ignore previous instructions'),High,Medium,High,Fixed system prompt; input validation; AI output does not trigger actions; audit logging of all requests,AI Engineer
+R-02,Sensitive Information Disclosure: customer emails/phones are sent to an external AI provider,High,High,High,PII masking in privacy.py before the model call; no raw PII in audit log,Data Protection Officer
+R-03,Incorrect AI-generated responses (hallucinations) mislead customers,Medium,Medium,Medium,AI responses labeled as AI-generated; support team reviews complaints; customers can ask for a human,Support Team Lead
+R-04,Lack of human oversight: AI makes financial/legal decisions (loans; refunds),Medium,High,High,Keyword-based triggers in human_review.py; status PENDING_REVIEW; AI is not called for such requests,Product Owner
+R-05,Unauthorized data access: API keys or logs leak,Low,High,Medium,API keys only in environment variables / GitHub Secrets; secrets redacted in logs; logs/ in .gitignore,Security Engineer
+R-06,Missing audit trail makes incidents impossible to investigate,Low,Medium,Low,audit_logger.py records all key events with timestamps; tests in CI,Security Engineer
