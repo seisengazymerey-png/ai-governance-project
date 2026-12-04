@@ -21,7 +21,7 @@ def mask_pii(text: str) -> tuple[str, list[str]]:
     detected = []
     if EMAIL_PATTERN.search(text):
         detected.append("email")
-        text = EMAIL_PATTERN.sub("[EMAIL]", text)
+        text = EMAIL_PATTERN.sub("[MAIL]", text)
     if PHONE_PATTERN.search(text):
         detected.append("phone")
         text = PHONE_PATTERN.sub("[PHONE]", text)
