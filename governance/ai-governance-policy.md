@@ -1,8 +1,7 @@
 # AI Governance Policy — AI Customer Support Assistant
 
 Version: 1.0
-Author: ____________
-Date: ____________
+Author: Seisengazy Merey
 
 Based on principles from NIST AI RMF, ISO/IEC 42001 and responsible AI practices. This document does not claim formal certification or legal compliance.
 
