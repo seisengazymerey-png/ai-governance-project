@@ -64,7 +64,7 @@ Logs are excluded from Git (`.gitignore`) and must be accessible only to the sec
 
 Governance or security issues include: PII leak, prompt injection that bypasses controls, the AI making a decision that should have gone to a human, leaked API keys, or missing logs.
 
-1. Report the issue to the Security Engineer / Data Protection Officer (email: ____________) or open a GitHub Issue labeled `governance-incident` (without including personal data).
+1. Report the issue to the Security Engineer / Data Protection Officer (email:seisengazymerei@gmail.com) or open a GitHub Issue labeled `governance-incident` (without including personal data).
 2. If an API key leaked, revoke it immediately.
 3. The responsible owner investigates using the audit log, fixes the issue and updates `risk-register.csv`.
 4. Serious incidents are reviewed within 72 hours and the policy is updated if needed.
